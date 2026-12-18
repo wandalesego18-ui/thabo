@@ -1,0 +1,6 @@
+{
+  "name": "APEX SOVEREIGN OS",
+  "description": "Autonomous AI Operating System & Command Center featuring an interactive African AI avatar, multilingual voice engine, multi-brain orchestrator, media studio, real PDF/Excel document factory, and 1-click hardware auto-bridge.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
